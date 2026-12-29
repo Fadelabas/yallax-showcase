@@ -16,7 +16,7 @@ A mobile platform for ride-hailing and deliveries, with separate workflows for c
 Flutter / Dart · Laravel (REST API) · PHP · MySQL · Google Maps · Firebase Cloud Messaging
 
 ## Visuals
-| Architecture (illustration, not a screenshot) | Admin compliance dashboard (development build, demo data) |
+| Architecture (illustration, not a screenshot) | Admin compliance dashboard (development build, demo data; internal build label masked) |
 |---|---|
 | ![Architecture](screenshots/architecture-illustration.png) | ![Admin dashboard](screenshots/admin-compliance-dashboard.jpg) |
 
